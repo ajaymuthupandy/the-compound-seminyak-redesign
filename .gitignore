@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.next/
+qa/
+qa-live/
+audit/
+.vercel/
+assets-original/
+playwright-report/
+test-results/
+*.log
+.env*

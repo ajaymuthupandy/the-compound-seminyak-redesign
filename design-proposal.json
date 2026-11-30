@@ -1,0 +1,18 @@
+{
+  "site": "the-compound-seminyak",
+  "industry": "fitness-wellness-club",
+  "style": {
+    "primary": "#105 High-Contrast Brutalism",
+    "supporting": [],
+    "layout": ["#63 Split-Screen"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "fonts": ["Barlow Condensed"],
+  "palette": ["#171813", "#f8f7f4", "#e75a31"],
+  "hero": "split screen: realistic three-dimensional photographic venue installation right, condensed Train Recover Belong statement left",
+  "sections": ["split photographic 3D hero", "four-up experience gallery", "gym editorial and statistics", "three-column training facilities", "wellness editorial and contrast statistics", "three-column recovery facilities", "split rooftop screen", "villa editorial and statistics", "retreat rate workspace", "inclusions and additions workspace", "retreat terms workspace", "cafe editorial and statistics", "cafe menu and food workspace", "membership rate workspace", "membership details workspace", "spa treatment workspace", "spa package workspace", "villa stay and gallery", "club story", "four-part club gallery", "searchable FAQ workspace", "community review composition", "map and location", "closing statement and compact footer"],
+  "motifs": ["real venue photography in dimensional frames", "fine structural rules", "orange architectural accents"],
+  "components": ["PhotographicScene", "AnchorNavigation", "ScreenFrames", "RateTabs", "MenuViewer", "FaqSearch", "FooterHeight"],
+  "header": "sticky solid header with exact anchor offsets; in-flow disclosure menu on mobile",
+  "footer": "compact single-screen closing statement and footer on warm taupe and dark ink"
+}

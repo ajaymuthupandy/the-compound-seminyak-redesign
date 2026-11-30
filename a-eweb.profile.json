@@ -1,0 +1,58 @@
+{
+  "site": "The Compound Seminyak",
+  "originalUrl": "https://thecompoundseminyak.com/",
+  "originalDomain": "thecompoundseminyak.com",
+  "siteType": "single-page",
+  "industry": "fitness-wellness-club",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Barlow Condensed",
+    "allowed": ["Barlow Condensed"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#171813", "#e75a31"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": true
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#105 High-Contrast Brutalism",
+    "supporting": [],
+    "layout": ["#63 Split-Screen"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "notes": [
+    "All visible text uses the logo's condensed font family.",
+    "Eyebrow labels are removed throughout.",
+    "The header is sticky; the mobile menu returns to normal flow while open.",
+    "Desktop and laptop sections use one-screen frames with content-specific layouts.",
+    "No text is placed over images or the 3D canvas.",
+    "Opening hours such as 06–22 are content, not decorative number labels."
+  ]
+}
